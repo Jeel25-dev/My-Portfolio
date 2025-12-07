@@ -1,0 +1,28 @@
+/* FloatingButton.module.css */
+@import "../vars.css";
+
+.FloatingButton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #710909;
+    color: #ffffff;
+    border: 1px;
+    text-align: center;
+    /*border-radius: 100%; Set border-radius to 50% for a perfect circle */
+    border-radius: 30px;
+    padding: 5px;
+    font-size: 30px;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    text-decoration: none;
+    
+    /* Add any additional styles as needed */
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  

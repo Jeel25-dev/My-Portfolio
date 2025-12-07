@@ -1,0 +1,22 @@
+[
+
+  {
+    "role": "Web Developmet Intern",
+    "organisation": "Techienutz IT Services",
+    "startDate": "Dec, 2023",
+    "endDate": "Jun, 20224",
+    "experiences": ["Worked on Frontend technology"],
+    "imageSrc": "history/techienuts.jpg"
+  },
+  {
+    "role": "Web Developmet Intern",
+    "organisation": "Universe Technologies",
+    "startDate": "May, 2023",
+    "endDate": "Jun, 2020",
+    "experiences": [
+      "Worked on E-Commerce website",
+      "Helped create frontend and backend part"
+    ],
+    "imageSrc": "history/universe_tech_logo.jpeg"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "title": "ITSOLUTIONS",
+    "imageSrc": "projects/it.png",
+    "description": "This is a project made to learn the latest languages by building an app.",
+    "skills": ["HTML", "CSS", "DJANGO"],
+    "source": "https://www.github.com"
+  },
+  {
+    "title": "TechCraft",
+    "imageSrc": "projects/tec.png",
+    "description": "This is a project made to learn the latest languages by building an app.",
+    "skills": ["React", "CSS", "DJANGO"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  }
+]
